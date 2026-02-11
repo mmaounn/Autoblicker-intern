@@ -1,0 +1,5 @@
+{
+  "framework": "nextjs",
+  "installCommand": "bun install && rm -f config/content.ts",
+  "buildCommand": "rm -f config/content.ts && next build"
+}

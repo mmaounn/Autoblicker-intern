@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoblicker - All-in-one Software für Autohändler</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .title-container {
+            background: #2563eb;
+            color: white;
+            padding: 30px 40px;
+            border-radius: 15px;
+            margin: 40px auto;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .title-word {
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(20px);
+            margin-right: 15px;
+            animation: slideInWord 0.8s ease-out forwards;
+        }
+
+        .word-1 { animation-delay: 0s; }
+        .word-2 { animation-delay: 1.5s; }
+        .word-3 { animation-delay: 3s; }
+        .word-4 { animation-delay: 4.5s; }
+        .word-5 { animation-delay: 6s; }
+        .word-6 { animation-delay: 7.5s; }
+
+        @keyframes slideInWord {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .main-container {
+            width: 70%;
+            max-width: 1200px;
+            margin: 0 auto;
+            border: 3px solid #2563eb;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header-section {
+            background: #f8fafc;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .header-section h2 {
+            color: #2563eb;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .features-section {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            min-height: 600px;
+        }
+
+        .feature-box {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transform: translateX(100%);
+            opacity: 0;
+            transition: all 0.8s ease-out;
+            cursor: pointer;
+        }
+
+        .feature-box:hover {
+            transform: translateX(0) translateY(-5px);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+            border-color: #2563eb;
+        }
+
+        .feature-image {
+            width: 80px;
+            height: 80px;
+            background: #2563eb;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .feature-text {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-top: 10px;
+        }
+
+        .platform-logos {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .platform-logo {
+            background: #f1f5f9;
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 12px;
+            font-size: 0.9rem;
+            color: #64748b;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        /* Animation classes */
+        .slide-in {
+            transform: translateX(0) !important;
+            opacity: 1 !important;
+        }
+
+        .show-logo {
+            opacity: 1 !important;
+        }
+
+        /* Feature animation delays */
+        .feature-1 { animation-delay: 9s; }
+        .feature-2 { animation-delay: 12s; }
+        .feature-3 { animation-delay: 15s; }
+        .feature-4 { animation-delay: 18s; }
+        .feature-5 { animation-delay: 21s; }
+        .feature-6 { animation-delay: 24s; }
+        .feature-7 { animation-delay: 27s; }
+        .feature-8 { animation-delay: 30s; }
+        .feature-9 { animation-delay: 33s; }
+        .feature-10 { animation-delay: 36s; }
+        .feature-11 { animation-delay: 39s; }
+        .feature-12 { animation-delay: 42s; }
+        .feature-13 { animation-delay: 45s; }
+
+        @media (max-width: 768px) {
+            .main-container {
+                width: 95%;
+            }
+            
+            .title-word {
+                font-size: 1.8rem;
+                margin-right: 8px;
+            }
+            
+            .features-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Title Section -->
+        <div class="title-container">
+            <span class="title-word word-1">Autoblicker:</span>
+            <span class="title-word word-2">all-in-one</span>
+            <span class="title-word word-3">Software</span>
+            <span class="title-word word-4">für</span>
+            <span class="title-word word-5">Autohändler</span>
+        </div>
+
+        <!-- Main Container -->
+        <div class="main-container">
+            <div class="header-section">
+                <h2>Funktionen & Features</h2>
+            </div>
+            
+            <div class="features-section">
+                <!-- Feature 1: Car Management -->
+                <div class="feature-box feature-1" onclick="openAutoblicker()">
+                    <div class="feature-image">🚗</div>
+                    <div class="feature-text">Car Management</div>
+                </div>
+
+                <!-- Feature 2: Invoice Management -->
+                <div class="feature-box feature-2" onclick="openAutoblicker()">
+                    <div class="feature-image">📄</div>
+                    <div class="feature-text">Invoice Management</div>
+                </div>
+
+                <!-- Feature 3: Reservation Management -->
+                <div class="feature-box feature-3" onclick="openAutoblicker()">
+                    <div class="feature-image">📅</div>
+                    <div class="feature-text">Reservation Management</div>
+                </div>
+
+                <!-- Feature 4: NoVA1 Erstellung -->
+                <div class="feature-box feature-4" onclick="openAutoblicker()">
+                    <div class="feature-image">📋</div>
+                    <div class="feature-text">NoVA1 Erstellung</div>
+                </div>
+
+                <!-- Feature 5: NoVA4 Erstellung -->
+                <div class="feature-box feature-5" onclick="openAutoblicker()">
+                    <div class="feature-image">📊</div>
+                    <div class="feature-text">NoVA4 Erstellung</div>
+                </div>
+
+                <!-- Feature 6: Buchhaltung -->
+                <div class="feature-box feature-6" onclick="openAutoblicker()">
+                    <div class="feature-image">💰</div>
+                    <div class="feature-text">Buchhaltung</div>
+                </div>
+
+                <!-- Feature 7: Inserat Platforms -->
+                <div class="feature-box feature-7" onclick="openAutoblicker()">
+                    <div class="feature-image">🌐</div>
+                    <div class="feature-text">Inserat Platforms</div>
+                    <div class="platform-logos">
+                        <div class="platform-logo logo-1">AutoScout24.at</div>
+                        <div class="platform-logo logo-2">Mobile.de</div>
+                        <div class="platform-logo logo-3">Willhaben.at</div>
+                    </div>
+                </div>
+
+                <!-- Feature 8: Eingangsrechnung KI-Scan -->
+                <div class="feature-box feature-8" onclick="openAutoblicker()">
+                    <div class="feature-image">🤖</div>
+                    <div class="feature-text">Eingangsrechnung KI-Scan & Verwaltung</div>
+                </div>
+
+                <!-- Feature 9: Charts & Statistics -->
+                <div class="feature-box feature-9" onclick="openAutoblicker()">
+                    <div class="feature-image">📈</div>
+                    <div class="feature-text">Intelligent Charts & Statistics</div>
+                </div>
+
+                <!-- Feature 10: Reports -->
+                <div class="feature-box feature-10" onclick="openAutoblicker()">
+                    <div class="feature-image">📑</div>
+                    <div class="feature-text">Intelligent Reports</div>
+                </div>
+
+                <!-- Feature 11: Finanzsperre -->
+                <div class="feature-box feature-11" onclick="openAutoblicker()">
+                    <div class="feature-image">🔒</div>
+                    <div class="feature-text">Finanzsperre Abfrage</div>
+                </div>
+
+                <!-- Feature 12: NoVA Berechnen -->
+                <div class="feature-box feature-12" onclick="openAutoblicker()">
+                    <div class="feature-image">🔢</div>
+                    <div class="feature-text">NoVA Berechnen über FIN</div>
+                </div>
+
+                <!-- Feature 13: Photo Background -->
+                <div class="feature-box feature-13" onclick="openAutoblicker()">
+                    <div class="feature-image">📸</div>
+                    <div class="feature-text">Photo Hintergrund mit 3D Schauraum Ersetzen</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
